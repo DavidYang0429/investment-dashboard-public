@@ -1,0 +1,17 @@
+node_modules/
+.DS_Store
+*.log
+.vercel/
+.playwright-cli/
+.superpowers/
+output/
+.env*
+!.env.example
+.claude/settings.local.json
+.claude/settings.local.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+credentials*.json

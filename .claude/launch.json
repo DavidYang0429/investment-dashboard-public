@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "投资一览表",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [".claude/server.js"],
+      "autoPort": true
+    }
+  ]
+}

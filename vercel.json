@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/*.js", "use": "@vercel/node" },
+    { "src": "assets/accessibility.js", "use": "@vercel/static" },
+    { "src": "index.html", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/api/quote",   "dest": "/api/quote.js"   },
+    { "src": "/api/history", "dest": "/api/history.js" },
+    { "src": "/api/ohlc",    "dest": "/api/ohlc.js"    },
+    { "src": "/api/sector",  "dest": "/api/sector.js"  },
+    { "src": "/api/disclosures", "dest": "/api/disclosures.js" },
+    { "src": "/api/disclosure-summary", "dest": "/api/disclosure-summary.js" },
+    { "src": "/assets/accessibility.js", "dest": "/assets/accessibility.js" },
+    { "src": "/(.*)",        "dest": "/index.html"      }
+  ]
+}
